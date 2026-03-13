@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<executable>
+  <category>Registration</category>
+  <title>Stripe Registration Program (MIATT)</title>
+  <description>Create stripes in 3D reference volume. </description>
+  <documentation-url></documentation-url>
+  <license></license>
+  <contributor>Hans J. Johnson, YOUR NAME XXXX </contributor>
+  <version>0.0.2</version>
+
+  <parameters advanced="false">
+    <label>Input Images</label>
+    <image>
+      <name>inputImageFile</name>
+      <longflag>inputImageFile</longflag>
+      <label>Input Image Volume</label>
+      <description>Path to the input image.</description>
+      <channel>input</channel>
+      <default></default>
+    </image>
+    <image>
+      <name>outputImageFile</name>
+      <longflag>outputImageFile</longflag>
+      <label>Output Image Volume</label>
+      <description>Path to the output image (created image with stripes).</description>
+      <default></default>
+      <channel>input</channel>
+    </image>
+  </parameters>
+</executable>
